@@ -7,7 +7,7 @@ interface IllustrationProps {
   size?: number;
 }
 
-const illustrationMap: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
+const illustrationMap: Record<string, React.ComponentType<{ size?: number; className?: string; strokeWidth?: number }>> = {
  '📚': BookOpen,
   '📄': FileText,
   '✏️': Pencil,
