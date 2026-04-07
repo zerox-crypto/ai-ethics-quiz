@@ -1,0 +1,6 @@
+{
+  "name": "ai-ethics-quiz",
+  "description": "Quiz interactif sur l'ethique de l'IA - Next.js avec timer",
+  "public": true,
+  "auto_init": false
+}
